@@ -527,3 +527,4 @@ fofoapi.com
 dnslog.cn
 u6ud2s.dnslog.cn
 webhook.site
+hot.tenchier.com
